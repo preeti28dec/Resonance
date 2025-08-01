@@ -1,25 +1,21 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import TechSpecs from "./components/techspecs/indext";
+import Compare from "./components/Compare/index";
+import Home from "./components/home/index";
+import Footer from "./components/footer/index";
+import Header from "./components/header/index";
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Header />
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/tech-specs" element={<TechSpecs />} />
+          <Route path="/compare" element={<Compare />} />
+        </Routes>
+      </BrowserRouter>
+      <Footer />
+    </>
   );
 }
-
-export default App;

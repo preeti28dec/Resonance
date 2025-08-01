@@ -9,7 +9,6 @@ const Compare = () => {
   const products = [
     {
       name: "Aura Pro II",
-      // Placeholder image URL for Aura Pro II, replace with actual image if available
       image: "./images/Headphonegreen.png",
       price: "$320",
       features: [
@@ -38,7 +37,6 @@ const Compare = () => {
     },
     {
       name: "Flow II",
-      // Placeholder image URL for Flow II, replace with actual image if available
       image: "./images/flow.png",
       price: "$160",
       features: [
